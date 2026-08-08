@@ -49,10 +49,8 @@
    `(font-lock-type-face ((t (:foreground ,light-green))))
    `(font-lock-warning-face ((t (:foreground ,gold))))
 
-   ;; Rust attributes & Preprocessor macros (#[derive(...)], #include)
+   ;; Rust attributes & Preprocessor macros
    `(font-lock-preprocessor-face ((t (:foreground ,pale-purple))))
-
-   ;; Tree-Sitter (Modern Rust/C support)
    `(treesit-font-lock-attribute-face ((t (:foreground ,pale-purple))))
    `(treesit-font-lock-macro-face ((t (:foreground ,cyan))))
    `(treesit-font-lock-property-face ((t (:foreground ,walnut))))
@@ -65,22 +63,38 @@
    `(flycheck-warning ((t (:underline (:style wave :color ,gold)))))
    `(flycheck-info ((t (:underline (:style wave :color ,cyan)))))
 
-   ;; Org Mode
-   `(org-document-title ((t (:foreground ,white :height 1.2 :weight normal))))
-   `(org-document-info ((t (:foreground ,cyan :slant normal))))
-   `(org-level-1 ((t (:foreground ,white :height 1.1 :weight normal))))
+   ;; ==============================================================
+   ;; Org Mode (Uniform sizes, explicit styles, clean code blocks)
+   ;; ==============================================================
+   `(org-document-title ((t (:foreground ,white :weight bold))))
+   `(org-document-info ((t (:foreground ,cyan))))
+   `(org-level-1 ((t (:foreground ,white :weight normal))))
    `(org-level-2 ((t (:foreground ,walnut :weight normal))))
    `(org-level-3 ((t (:foreground ,cyan :weight normal))))
    `(org-level-4 ((t (:foreground ,light-green :weight normal))))
    `(org-block ((t (:background ,bg-alt))))
-   `(org-block-begin-line ((t (:foreground ,muted-gray :background ,bg-alt :slant normal))))
-   `(org-block-end-line ((t (:foreground ,muted-gray :background ,bg-alt :slant normal))))
+   `(org-block-begin-line ((t (:foreground ,muted-gray :background ,bg-alt))))
+   `(org-block-end-line ((t (:foreground ,muted-gray :background ,bg-alt))))
    `(org-code ((t (:foreground ,eucalyptus :background ,bg-alt))))
    `(org-table ((t (:foreground ,cyan))))
    `(org-meta-line ((t (:foreground ,muted-gray))))
-   `(org-todo ((t (:foreground ,light-red :slant normal :weight normal))))
-   `(org-done ((t (:foreground ,light-green :weight normal))))
+   `(org-todo ((t (:foreground ,light-red :weight bold))))
+   `(org-done ((t (:foreground ,light-green :weight bold))))
    `(org-link ((t (:foreground ,cyan :underline t))))
+   `(org-bold ((t (:weight bold :foreground ,white))))
+   `(org-italic ((t (:slant italic :foreground ,pale-purple))))
+
+   ;; Org Agenda
+   `(org-agenda-structure ((t (:foreground ,white :weight bold))))
+   `(org-agenda-date ((t (:foreground ,cyan))))
+   `(org-agenda-date-today ((t (:foreground ,walnut :weight bold))))
+   `(org-agenda-done ((t (:foreground ,light-green))))
+   `(org-scheduled ((t (:foreground ,muted-gray))))
+   `(org-scheduled-today ((t (:foreground ,eucalyptus))))
+   `(org-scheduled-previously ((t (:foreground ,light-red))))
+   `(org-upcoming-deadline ((t (:foreground ,gold))))
+   `(org-warning ((t (:foreground ,blood :weight bold))))
+   `(org-time-grid ((t (:foreground ,muted-gray))))
 
    ;; Magit (Version Control)
    `(magit-diff-added ((t (:foreground ,light-green :background ,bg-alt))))
