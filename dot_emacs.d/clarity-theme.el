@@ -1,8 +1,10 @@
+;; -*- lexical-binding: t; -*-
+
 (deftheme clarity "A minimalist, high-contrast theme focused on structure and clarity without bold fonts.")
 
 (let ((white         "#ffffff")
       (walnut        "#ebc794")
-      (dark-gray     "#181818")
+      (dark-gray     "#131313")
       (hl-line-bg    "#262626")
       (region-bg     "#2a3b5d")
       (light-green   "#73df73")
