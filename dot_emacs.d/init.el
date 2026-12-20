@@ -41,6 +41,13 @@
 (global-display-line-numbers-mode)
 (setq display-line-numbers-type 'relative)
 
+;; ANSI escape sequences in compilation-mode
+(require 'ansi-color)
+(defun my/colorize-compilation-buffer ()
+  (let ((inhibit-read-only t))
+    (ansi-color-apply-on-region compilation-filter-start (point))))
+(add-hook 'compilation-filter-hook 'my/colorize-compilation-buffer)
+
 ;; =============
 ;; CORE BEHAVIOR
 ;; =============
