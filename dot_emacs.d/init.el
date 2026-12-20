@@ -1,3 +1,4 @@
+;; -*- lexical-binding: t; -*-
 ;; ==================
 ;; PACKAGE MANAGEMENT
 ;; ==================
@@ -28,7 +29,7 @@
 (fringe-mode 0)
 
 ;; Set font and load my custom theme.
-(set-frame-font "IBM Plex Mono-13" nil t)
+(set-frame-font "Consolas-14" nil t)
 (load-theme 'clarity t)
 
 ;; Smooth pixel-level precision scrolling without kinetic momentum.
@@ -370,3 +371,8 @@
 (use-package olivetti
   :ensure t
   :hook (org-mode . olivetti-mode))
+
+
+;; КОСТЫЛЬ
+(setq reverse-im-input-methods '("cyrillic-jcuken"))
+(reverse-im-mode 1)
